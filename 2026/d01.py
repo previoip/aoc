@@ -6,7 +6,7 @@ def parse(s: str):
 
 def countunique(iterable):  
   counter = defaultdict(int)
-  for i in parse(iterable):
+  for i in iterable:
     counter[i] += 1
   return counter
 
